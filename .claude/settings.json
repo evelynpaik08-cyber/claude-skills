@@ -1,0 +1,15 @@
+{
+  "extraKnownMarketplaces": {
+    "my-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "evelynpaik08-cyber/claude-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "impeccable@my-marketplace": true,
+    "taste-skill@my-marketplace": true,
+    "web-design-guidelines@my-marketplace": true
+  }
+}
