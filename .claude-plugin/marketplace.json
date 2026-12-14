@@ -10,6 +10,24 @@
         "url": "pbakaus/impeccable",
         "path": "plugin"
       }
+    },
+    {
+      "name": "taste-skill",
+      "description": "Professional company websites, checked in a real browser (by leonxlnx)",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      }
+    },
+    {
+      "name": "web-design-guidelines",
+      "description": "Review UI code against Vercel's Web Interface Guidelines",
+      "source": {
+        "source": "git-subdir",
+        "url": "vercel-labs/agent-skills",
+        "path": "skills/web-design-guidelines"
+      },
+      "skills": ["."]
     }
   ]
 }
