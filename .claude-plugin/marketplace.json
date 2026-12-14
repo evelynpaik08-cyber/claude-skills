@@ -1,0 +1,15 @@
+{
+  "name": "my-marketplace",
+  "owner": { "name": "evelynpaik08-cyber" },
+  "plugins": [
+    {
+      "name": "impeccable",
+      "description": "Frontend design skill by Paul Bakaus",
+      "source": {
+        "source": "git-subdir",
+        "url": "pbakaus/impeccable",
+        "path": "plugin"
+      }
+    }
+  ]
+}
